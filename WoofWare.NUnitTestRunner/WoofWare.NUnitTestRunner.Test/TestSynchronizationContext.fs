@@ -67,7 +67,7 @@ module TestSynchronizationContext =
                                             let (OutputStreamId currentGuid) = current
                                             capturedValue <- currentGuid
                                         ),
-                                        ()
+                                        (null : obj)
                                     )
 
                                     contextValues.Add (expectedId, capturedValue)
