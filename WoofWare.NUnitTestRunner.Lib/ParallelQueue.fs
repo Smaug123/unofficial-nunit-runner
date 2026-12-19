@@ -340,7 +340,7 @@ type ParallelQueue
                                         }
                                         |> Async.StartImmediate
                                     ),
-                                    null
+                                    (null : obj)
                                 )
                             |> Task.Factory.StartNew
                             |> ignore<Task>
